@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Prog7314_InnerSpace</string>
+    <string name="title_home">Home</string>
+    <string name="title_addjournal">Add Journal</string>
+    <string name="title_pastjournal">Past Journal</string>
+    <string name="title_quote">Quote</string>
+    <string name="title_setting">Setting</string>
+</resources>

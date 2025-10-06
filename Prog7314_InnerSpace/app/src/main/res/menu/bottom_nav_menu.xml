@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home_black_24dp"
+        android:title="@string/title_home" />
+
+    <item
+        android:id="@+id/navigation_addJournal"
+        android:icon="@drawable/ic_dashboard_black_24dp"
+        android:title="@string/title_addjournal" />
+
+    <item
+        android:id="@+id/navigation_pastJournal"
+        android:icon="@drawable/ic_notifications_black_24dp"
+        android:title="@string/title_pastjournal" />
+
+    <item
+        android:id="@+id/navigation_quote"
+        android:icon="@drawable/ic_notifications_black_24dp"
+        android:title="@string/title_quote" />
+
+    <item
+        android:id="@+id/navigation_setting"
+        android:icon="@drawable/ic_notifications_black_24dp"
+        android:title="@string/title_setting" />
+</menu>

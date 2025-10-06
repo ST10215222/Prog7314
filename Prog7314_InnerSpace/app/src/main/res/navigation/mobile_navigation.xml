@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="student.projects.prog7314_innerspace.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_addJournal"
+        android:name="student.projects.prog7314_innerspace.ui.addjournal.AddJournalFragment"
+        android:label="@string/title_addjournal"
+        tools:layout="@layout/fragment_addjournal" />
+
+    <fragment
+        android:id="@+id/navigation_pastJournal"
+        android:name="student.projects.prog7314_innerspace.ui.notifications.NotificationsFragment"
+        android:label="@string/title_pastjournal"
+        tools:layout="@layout/fragment_pastjournal" />
+
+    <fragment
+        android:id="@+id/navigation_quote"
+        android:name="student.projects.prog7314_innerspace.ui.notifications.NotificationsFragment"
+        android:label="@string/title_quote"
+        tools:layout="@layout/fragment_quote" />
+
+    <fragment
+        android:id="@+id/navigation_setting"
+        android:name="student.projects.prog7314_innerspace.ui.notifications.NotificationsFragment"
+        android:label="@string/title_setting"
+        tools:layout="@layout/fragment_setting" />
+
+
+</navigation>
